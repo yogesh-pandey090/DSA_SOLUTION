@@ -28,3 +28,4 @@
 | 26 | [Find the Distance Value Between Two Arrays](./LeetCode/Easy/Find%20the%20Distance%20Value%20Between%20Two%20Arrays) | [LeetCode](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | 05 Nov 2026 | 11:46 pm |
 | 27 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 10 Nov 2026 | 06:26 pm |
 | 28 | [Replace Employee ID With The Unique Identifier](./LeetCode/Easy/Replace%20Employee%20ID%20With%20The%20Unique%20Identifier) | [LeetCode](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | 06 Dec 2026 | 09:20 pm |
+| 29 | [Rising Temperature](./LeetCode/Easy/Rising%20Temperature) | [LeetCode](https://leetcode.com/problems/rising-temperature/) | Easy | 08 Dec 2026 | 01:10 am |
