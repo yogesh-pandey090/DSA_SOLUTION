@@ -1,12 +1,12 @@
 {
-  "totalSolved": 30,
-  "currentStreak": 1,
+  "totalSolved": 31,
+  "currentStreak": 2,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-08",
+  "lastSyncDate": "2026-12-09",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 18,
-    "medium": 11,
+    "medium": 12,
     "hard": 0,
     "basic": 1
   },
@@ -40,7 +40,8 @@
     "LeetCode_Find_the_Distance_Value_Between_Two_Arrays": true,
     "LeetCode_Palindrome_Number": true,
     "LeetCode_Replace_Employee_ID_With_The_Unique_Identifier": true,
-    "LeetCode_Rising_Temperature": true
+    "LeetCode_Rising_Temperature": true,
+    "LeetCode_Reverse_Integer": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -63,9 +64,10 @@
     "2026-11-05": 1,
     "2026-11-10": 1,
     "2026-12-06": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Rising Temperature"
+    "Reverse Integer"
   ]
 }
