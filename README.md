@@ -34,3 +34,4 @@
 | 32 | [Max Sum Subarray of Size K](./GeeksForGeeks/Easy/Max%20Sum%20Subarray%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | 14 Dec 2026 | 09:01 am |
 | 33 | [Maximum Average Subarray I](./LeetCode/Easy/Maximum%20Average%20Subarray%20I) | [LeetCode](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | 14 Dec 2026 | 09:30 am |
 | 34 | [Maximum Average Subarray](./GeeksForGeeks/Easy/Maximum%20Average%20Subarray) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-average-subarray5859/1) | Easy | 14 Dec 2026 | 10:14 am |
+| 35 | [Two Sum II - Input Array Is Sorted](./LeetCode/Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | 14 Dec 2026 | 06:40 pm |

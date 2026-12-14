@@ -1,12 +1,12 @@
 {
-  "totalSolved": 35,
+  "totalSolved": 36,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 13,
+    "medium": 14,
     "hard": 0,
     "basic": 1
   },
@@ -45,7 +45,8 @@
     "GeeksForGeeks_Count_Pairs_with_Sum": true,
     "GeeksForGeeks_Max_Sum_Subarray_of_Size_K": true,
     "LeetCode_Maximum_Average_Subarray_I": true,
-    "GeeksForGeeks_Maximum_Average_Subarray": true
+    "GeeksForGeeks_Maximum_Average_Subarray": true,
+    "LeetCode_Two_Sum_II_-_Input_Array_Is_Sorted": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -71,11 +72,12 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-11": 1,
-    "2026-12-14": 3
+    "2026-12-14": 4
   },
   "todayProblems": [
     "Max Sum Subarray of Size K",
     "Maximum Average Subarray I",
-    "Maximum Average Subarray"
+    "Maximum Average Subarray",
+    "Two Sum II - Input Array Is Sorted"
   ]
 }
