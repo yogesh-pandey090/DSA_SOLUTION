@@ -33,3 +33,4 @@
 | 31 | [Count Pairs with Sum](./GeeksForGeeks/Medium/Count%20Pairs%20with%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum--150253/1) | Medium | 11 Dec 2026 | 11:41 am |
 | 32 | [Max Sum Subarray of Size K](./GeeksForGeeks/Easy/Max%20Sum%20Subarray%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | 14 Dec 2026 | 09:01 am |
 | 33 | [Maximum Average Subarray I](./LeetCode/Easy/Maximum%20Average%20Subarray%20I) | [LeetCode](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | 14 Dec 2026 | 09:30 am |
+| 34 | [Maximum Average Subarray](./GeeksForGeeks/Easy/Maximum%20Average%20Subarray) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-average-subarray5859/1) | Easy | 14 Dec 2026 | 10:14 am |
