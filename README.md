@@ -31,3 +31,4 @@
 | 29 | [Rising Temperature](./LeetCode/Easy/Rising%20Temperature) | [LeetCode](https://leetcode.com/problems/rising-temperature/) | Easy | 08 Dec 2026 | 01:10 am |
 | 30 | [Reverse Integer](./LeetCode/Medium/Reverse%20Integer) | [LeetCode](https://leetcode.com/problems/reverse-integer/) | Medium | 09 Dec 2026 | 12:08 am |
 | 31 | [Count Pairs with Sum](./GeeksForGeeks/Medium/Count%20Pairs%20with%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum--150253/1) | Medium | 11 Dec 2026 | 11:41 am |
+| 32 | [Max Sum Subarray of Size K](./GeeksForGeeks/Easy/Max%20Sum%20Subarray%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Easy | 14 Dec 2026 | 09:01 am |
