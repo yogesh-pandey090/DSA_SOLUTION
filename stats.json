@@ -1,12 +1,12 @@
 {
-  "totalSolved": 36,
-  "currentStreak": 1,
+  "totalSolved": 37,
+  "currentStreak": 2,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-14",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-15",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 14,
+    "medium": 15,
     "hard": 0,
     "basic": 1
   },
@@ -46,7 +46,8 @@
     "GeeksForGeeks_Max_Sum_Subarray_of_Size_K": true,
     "LeetCode_Maximum_Average_Subarray_I": true,
     "GeeksForGeeks_Maximum_Average_Subarray": true,
-    "LeetCode_Two_Sum_II_-_Input_Array_Is_Sorted": true
+    "LeetCode_Two_Sum_II_-_Input_Array_Is_Sorted": true,
+    "LeetCode_Number_of_Sub-arrays_of_Size_K_and_Average_Greater_than_or_Equal_to_Threshold": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -72,12 +73,10 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-11": 1,
-    "2026-12-14": 4
+    "2026-12-14": 4,
+    "2026-12-15": 1
   },
   "todayProblems": [
-    "Max Sum Subarray of Size K",
-    "Maximum Average Subarray I",
-    "Maximum Average Subarray",
-    "Two Sum II - Input Array Is Sorted"
+    "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold"
   ]
 }
