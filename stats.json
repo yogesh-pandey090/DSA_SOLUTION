@@ -1,12 +1,12 @@
 {
-  "totalSolved": 40,
-  "currentStreak": 3,
+  "totalSolved": 41,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-16",
+  "lastSyncDate": "2026-12-18",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 18,
+    "medium": 19,
     "hard": 0,
     "basic": 1
   },
@@ -50,7 +50,8 @@
     "LeetCode_Number_of_Sub-arrays_of_Size_K_and_Average_Greater_than_or_Equal_to_Threshold": true,
     "LeetCode_Maximum_Points_You_Can_Obtain_from_Cards": true,
     "GeeksForGeeks_First_Negative_in_Windows_of_Size_K": true,
-    "GeeksForGeeks_K_Sized_Subarray_Maximum": true
+    "GeeksForGeeks_K_Sized_Subarray_Maximum": true,
+    "LeetCode_Longest_Substring_Without_Repeating_Characters": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -78,9 +79,10 @@
     "2026-12-11": 1,
     "2026-12-14": 4,
     "2026-12-15": 3,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "K Sized Subarray Maximum"
+    "Longest Substring Without Repeating Characters"
   ]
 }
