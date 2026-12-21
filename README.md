@@ -40,3 +40,4 @@
 | 38 | [First Negative in Windows of Size K](./GeeksForGeeks/Medium/First%20Negative%20in%20Windows%20of%20Size%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1) | Medium | 15 Dec 2026 | 09:45 pm |
 | 39 | [K Sized Subarray Maximum](./GeeksForGeeks/Medium/K%20Sized%20Subarray%20Maximum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1) | Medium | 16 Dec 2026 | 09:52 am |
 | 40 | [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) | [LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | 18 Dec 2026 | 09:32 am |
+| 41 | [Print n to 1 Without Loop](./GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1) | Basic | 21 Dec 2026 | 08:50 am |
