@@ -1,14 +1,14 @@
 {
-  "totalSolved": 42,
+  "totalSolved": 43,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 21,
     "medium": 19,
     "hard": 0,
-    "basic": 2
+    "basic": 3
   },
   "syncedProblems": {
     "GeeksForGeeks_Binary_Search": true,
@@ -52,7 +52,8 @@
     "GeeksForGeeks_First_Negative_in_Windows_of_Size_K": true,
     "GeeksForGeeks_K_Sized_Subarray_Maximum": true,
     "LeetCode_Longest_Substring_Without_Repeating_Characters": true,
-    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
+    "GeeksForGeeks_Sum_of_Natural_Numbers": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -82,9 +83,10 @@
     "2026-12-15": 3,
     "2026-12-16": 1,
     "2026-12-18": 1,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "todayProblems": [
-    "Print n to 1 Without Loop"
+    "Print n to 1 Without Loop",
+    "Sum of Natural Numbers"
   ]
 }
