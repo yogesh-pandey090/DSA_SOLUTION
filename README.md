@@ -46,3 +46,4 @@
 | 44 | [Nth Even Fibonacci](./GeeksForGeeks/Basic/Nth%20Even%20Fibonacci) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-even-fibonacci-number1119/1) | Basic | 22 Dec 2026 | 09:44 am |
 | 45 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 24 Dec 2026 | 01:17 pm |
 | 46 | [Largest in Array](./GeeksForGeeks/Basic/Largest%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | Basic | 24 Dec 2026 | 02:09 pm |
+| 47 | [Min and Max in Array](./GeeksForGeeks/Basic/Min%20and%20Max%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Basic | 24 Dec 2026 | 02:17 pm |
