@@ -44,3 +44,4 @@
 | 42 | [Sum of Natural Numbers](./GeeksForGeeks/Basic/Sum%20of%20Natural%20Numbers) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | Basic | 21 Dec 2026 | 10:02 am |
 | 43 | [Factorial](./GeeksForGeeks/Basic/Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/factorial5739/1) | Basic | 21 Dec 2026 | 10:23 am |
 | 44 | [Nth Even Fibonacci](./GeeksForGeeks/Basic/Nth%20Even%20Fibonacci) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-even-fibonacci-number1119/1) | Basic | 22 Dec 2026 | 09:44 am |
+| 45 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 24 Dec 2026 | 01:17 pm |
