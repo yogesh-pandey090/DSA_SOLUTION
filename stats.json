@@ -1,14 +1,14 @@
 {
-  "totalSolved": 46,
+  "totalSolved": 47,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 22,
     "medium": 19,
     "hard": 0,
-    "basic": 5
+    "basic": 6
   },
   "syncedProblems": {
     "GeeksForGeeks_Binary_Search": true,
@@ -56,7 +56,8 @@
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
     "GeeksForGeeks_Factorial": true,
     "GeeksForGeeks_Nth_Even_Fibonacci": true,
-    "GeeksForGeeks_Reverse_Array": true
+    "GeeksForGeeks_Reverse_Array": true,
+    "GeeksForGeeks_Largest_in_Array": true
   },
   "activityHistory": {
     "2026-09-27": 1,
@@ -88,9 +89,10 @@
     "2026-12-18": 1,
     "2026-12-21": 3,
     "2026-12-22": 1,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "todayProblems": [
-    "Reverse Array"
+    "Reverse Array",
+    "Largest in Array"
   ]
 }
